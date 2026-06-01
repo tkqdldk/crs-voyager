@@ -1,0 +1,10 @@
+# To switch providers, edit this file.
+#
+# Supports standard OpenAI, hosted Open Source models or local Open Source models.
+
+model_list:
+  - model_name: qwen-coder-local
+    litellm_params:
+      model: ollama/qwen3-coder
+      api_base: os.environ/OLLAMA_BASE_URL
+
